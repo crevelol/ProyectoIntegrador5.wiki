@@ -135,7 +135,152 @@ desarrollo del sistema informático</td>
 <td>$0</td>
 </tr>
 <tr>
-<td colspan="2">TOTAL SOFTWARE</td>
-<td colspan="2">$300</td>
+<td colspan="3">TOTAL SOFTWARE</td>
+<td>$1200</td>
 </tr>
 </table>
+<table>
+<tr>
+<th colspan="2">COSTOS INDIRECTOS</th>
+<th colspan="2"> Total, costos indirectos</th>
+</tr>
+<tr>
+<td>Descripción de los costos indirectos</td>
+<td>Valor promedio mensual</td>
+<td>Número de meses del proyecto</td>
+<td>Valor total</td>
+</tr>
+<tr>
+<td>Costo Vivienda</td>
+<td>$400</td>
+<td>1</td>
+<td> $400</td>
+</tr>
+<tr>
+<td>Consumo de Agua</td>
+<td>$50</td>
+<td>1</td>
+<td>$50</td>
+</tr>
+<tr>
+<td>Luz</td>
+<td>$50</td>
+<td>1</td>
+<td>$50</td>
+</tr>
+<tr>
+<td>Consumo Promedio de Internet</td>
+<td>$50</td>
+<td>1</td>
+<td>$50</td>
+</tr>
+<tr>
+<td>Consumo Promedio de Alimentos</td>
+<td>$120</td>
+<td>1</td>
+<td>$120</td>
+</tr>
+<tr>
+<td>Suministros</td>
+<td>$30</td>
+<td>1</td>
+<td>$30</td>
+</tr>
+<tr>
+<td colspan="3">TOTAL, COSTOS INDIRECTOS</td>
+<td>$670</td>
+</tr>
+</table>
+<table>
+<tr>
+<th>Descripción</th>
+<th>Cantidad</th>
+<th>Valor</th>
+<th>Total</th>
+<th>30% depreciación anual</th>
+<th>Valor Total</th>
+</tr>
+<tr>
+<td>Descripción de cada hardware que se
+requiere para desarrollar el sistema
+informático</td>
+<td>Número de
+elementos</td>
+<td>Costo unitario</td>
+<td>Costo total</td>
+<td>Cálculo de la
+depreciación
+anual</td>
+<td>Costo para
+el proyecto</td>
+</tr>
+<tr>
+<td>Laptop Toshiba i7 2da Generación</td>
+<td>1</td>
+<td>800</td>
+<td>800</td>
+<td>240</td>
+<td>560</td>
+</tr>
+<tr>
+<td>Laptop HP i3 5ta Generación</td>
+<td>1</td>
+<td>750</td>
+<td>750</td>
+<td>225</td>
+<td>525</td>
+</tr>
+<tr>
+<td>Laptop Acer i5 2da Generación</td>
+<td>1</td>
+<td>800</td>
+<td>800</td>
+<td>240</td>
+<td>560</td>
+</tr>
+<tr>
+<td>Desktop i7 6ta Generación</td>
+<td>1</td>
+<td>1500</td>
+<td>1500</td>
+<td>450</td>
+<td>1050</td>
+</tr>
+<tr>
+<td colspan="5">TOTAL HARDWARE</td>
+<td>$2695</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<th>COSTOS</th>
+<td>$3665</td>
+</tr>
+<tr>
+<th>COSTOS DIRECTOS</th>
+<td>$2995</td>
+</tr>
+</table>
+
+## 2. Análisis de riesgo
+
+![](https://eastus1-mediap.svc.ms/transform/thumbnail?provider=spo&inputFormat=png&cs=fFNQTw&docid=https%3A%2F%2Festliveupsedu-my.sharepoint.com%3A443%2F_api%2Fv2.0%2Fdrives%2Fb!9mYpJeuEMkqz07PibL0__AmgW5V2Ib5MrlYsv010i220GVT8un6aTLJ3zzGWv4n7%2Fitems%2F01DJY6EHTE2WK7XG7AJZEIGS6SLMVZ7PTF%3Fversion%3DPublished&encodeFailures=1&ctag=%22c%3A%7BFB95D564-E09B-484E-834B-D25B2B9FBE65%7D%2C1%22&srcWidth=&srcHeight=&width=1366&height=629&action=Access)
+
+## 3. Prototipo
+
+> 3.1. Mapa de navegación
+
+![](https://media.discordapp.net/attachments/709929879101112414/733130572225839175/Proyecto_Integrador_5to_-Diagrama_de_Navegacion.png?width=513&height=480)
+
+> 3.2. Implementación de navegación en JSF
+
+![](https://media.discordapp.net/attachments/709929879101112414/733129371035893840/unknown.png?width=854&height=480)
+
+![](https://media.discordapp.net/attachments/709929879101112414/733129420818219028/unknown.png?width=854&height=480)
+
+![](https://media.discordapp.net/attachments/709929879101112414/733129440309149716/unknown.png?width=854&height=480)
+
+![](https://media.discordapp.net/attachments/709929879101112414/733129482067640391/unknown.png?width=854&height=480)
+
+![](https://media.discordapp.net/attachments/709929879101112414/733129510668599326/unknown.png?width=854&height=480)
