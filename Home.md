@@ -44,7 +44,9 @@ Multidimensionales
 <td>Manejo de Abstracción de Datos, Proactivo</td>
 </tr>
 </table>
-> 1.2 Recursos
+
+> 1.2. Recursos
+
 <table>
 <tr>
 <th>Descripción</th>
