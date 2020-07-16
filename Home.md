@@ -265,7 +265,7 @@ el proyecto</td>
 
 ## 2. Análisis de riesgo
 
-![](https://eastus1-mediap.svc.ms/transform/thumbnail?provider=spo&inputFormat=png&cs=fFNQTw&docid=https%3A%2F%2Festliveupsedu-my.sharepoint.com%3A443%2F_api%2Fv2.0%2Fdrives%2Fb!9mYpJeuEMkqz07PibL0__AmgW5V2Ib5MrlYsv010i220GVT8un6aTLJ3zzGWv4n7%2Fitems%2F01DJY6EHTE2WK7XG7AJZEIGS6SLMVZ7PTF%3Fversion%3DPublished&encodeFailures=1&ctag=%22c%3A%7BFB95D564-E09B-484E-834B-D25B2B9FBE65%7D%2C1%22&srcWidth=&srcHeight=&width=1366&height=629&action=Access)
+![](https://media.discordapp.net/attachments/709929879101112414/733131630742470676/unknown.png?width=1026&height=456)
 
 ## 3. Prototipo
 
